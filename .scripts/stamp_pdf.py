@@ -10,7 +10,8 @@ from reportlab.pdfgen import canvas
 def stamp(src, dst, label, font="Helvetica-Bold", size=9, margin=14):
     reader = PdfReader(src)
     writer = PdfWriter()
-    for page in reader.pages:
+    for src_page in reader.pages:
+        page = writer.add_page(src_page)  # attach to writer first (required by pypdf >= 7)
         if page.get("/Rotate", 0) % 360:
             page.transfer_rotation_to_content()  # so "top right" is really top right
         w = float(page.mediabox.width)
@@ -31,7 +32,6 @@ def stamp(src, dst, label, font="Helvetica-Bold", size=9, margin=14):
         buf.seek(0)
 
         page.merge_page(PdfReader(buf).pages[0])
-        writer.add_page(page)
     with open(dst, "wb") as f:
         writer.write(f)
 

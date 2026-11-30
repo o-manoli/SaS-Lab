@@ -127,7 +127,7 @@ out, items = sys.argv[1], sys.argv[2:]
 w = PdfWriter(clone_from=out)
 for it in items:
     title, page = it.rsplit("|", 1)
-    w.add_outline_item(title, int(page))
+    w.add_outline_item(title=title, page_number=int(page))
 w.write(out)
 PY
 
