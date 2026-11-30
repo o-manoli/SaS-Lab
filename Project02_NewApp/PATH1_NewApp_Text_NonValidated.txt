@@ -1,0 +1,94 @@
+0000 **************************************************************************0
+0001 CONFIGURATION AS-INTERFACE SAFETY MONITOR                                 1
+0002 IDENT: "Project 02, Workplace 9, 30.11.2026"                              2
+0003 **************************************************************************3
+0004 MONITOR SECTION                                                           4
+0005 **************************************************************************5
+0006 MONITOR VERSION:  03.10 enhanced                                          6
+0007 CONFIG STRUCTURE: 02.01                                                   7
+0008 PC VERSION:       02.03                                                   8
+0009 DOWNLOAD TIME:    2026/11/30 16:55                                        9
+0010 NOT VALIDATED                                                             0
+0011 MONITOR ADDRESS:   28 - 31  DIAGNOSIS: assigned devices                   1
+0012 MODE:             one output group                                        2
+0013 DIAG FREEZE:      no                                                      3
+0014 ERROR UNLOCK:     no                                                      4
+0015 OUTPUT CH1:       relais                                                  5
+0016 OUTPUT CH2:       relais, AS-i         CODE:       19 A6 75 BC            6
+0017 **************************************************************************7
+0018 DEVICE SECTION                                                            8
+0019 **************************************************************************9
+0020 NUMBER OF DEVICES:   5                                                    0
+0021 --------------------------------------------------------------------------1
+0022 INDEX:       32 = "Light Curtain, Workplace 09"                           2
+0023 TYPE:        20 = double channel forced safety input                      3
+0024 SUBTYPE:    no startup test                                               4
+0025 SUBTYPE:    no local acknowledge                                          5
+0026 ASSIGNED:   channel one                                                   6
+0027 SAFE SLAVE:  12                                                           7
+0028 --------------------------------------------------------------------------8
+0029 INDEX:       33 = "EM Door Switch, Workplace 9"                           9
+0030 TYPE:        21 = double channel dependent safety input                   0
+0031 SUBTYPE:    no startup test                                               1
+0032 SUBTYPE:    no local acknowledge                                          2
+0033 ASSIGNED:   channel one                                                   3
+0034 SAFE SLAVE:  14                                                           4
+0035 SYNC TIME:      0.400 Sec                                                 5
+0036 --------------------------------------------------------------------------6
+0037 INDEX:       34 = "Emergency Shutdown"                                    7
+0038 TYPE:        20 = double channel forced safety input                      8
+0039 SUBTYPE:    no startup test                                               9
+0040 SUBTYPE:    no local acknowledge                                          0
+0041 ASSIGNED:   channel one                                                   1
+0042 SAFE SLAVE:  10                                                           2
+0043 --------------------------------------------------------------------------3
+0044 INDEX:       35 = "Activation, Push Botton (M)"                           4
+0045 TYPE:        81 = manual start standard slave                             5
+0046 ASSIGNED:   channel one                                                   6
+0047 ADDRESS:     7A  BIT: In-2 noninv                                         7
+0048 --------------------------------------------------------------------------8
+0049 INDEX:       36 = "OSSD Workplace 09"                                     9
+0050 TYPE:       101 = stop category 0                                         0
+0051 ASSIGNED:   channel one                                                   1
+0052 **************************************************************************2
+0053 SUBDEVICE SECTION                                                         3
+0054 **************************************************************************4
+0055 ADDRESS:      1 no entry                                                  5
+0056 ADDRESS:      2 no entry                                                  6
+0057 ADDRESS:      3 not used standard                                         7
+0058 ADDRESS:      4 not used standard                                         8
+0059 ADDRESS:      5 no entry                                                  9
+0060 ADDRESS:      6 no entry                                                  0
+0061 ADDRESS:      7 used standard extended A                                  1
+0062 ADDRESS:      8 no entry                                                  2
+0063 ADDRESS:      9 no entry                                                  3
+0064 ADDRESS:     10 used safety input      CODE:       36 EC DA 5B            4
+0065 ADDRESS:     11 no entry                                                  5
+0066 ADDRESS:     12 used safety input      CODE:       1D B7 EC 69            6
+0067 ADDRESS:     13 no entry                                                  7
+0068 ADDRESS:     14 used safety input      CODE:       29 7E BC 65            8
+0069 ADDRESS:     15 no entry                                                  9
+0070 ADDRESS:     16 no entry                                                  0
+0071 ADDRESS:     17 no entry                                                  1
+0072 ADDRESS:     18 no entry                                                  2
+0073 ADDRESS:     19 no entry                                                  3
+0074 ADDRESS:     20 no entry                                                  4
+0075 ADDRESS:     21 no entry                                                  5
+0076 ADDRESS:     22 no entry                                                  6
+0077 ADDRESS:     23 no entry                                                  7
+0078 ADDRESS:     24 no entry                                                  8
+0079 ADDRESS:     25 no entry                                                  9
+0080 ADDRESS:     26 no entry                                                  0
+0081 ADDRESS:     27 no entry                                                  1
+0082 ADDRESS:     28 not used standard                                         2
+0083 ADDRESS:     29 not used standard                                         3
+0084 ADDRESS:     30 not used standard                                         4
+0085 ADDRESS:     31 not used standard                                         5
+0086 **************************************************************************6
+0087 INFO SECTION                                                              7
+0088 **************************************************************************8
+0089 INACTIVE:    none                                                         9
+0090 **************************************************************************0
+0091 NOT VALIDATED                                                             1
+0092 END OF CONFIGURATION                                                      2
+0093 **************************************************************************3
