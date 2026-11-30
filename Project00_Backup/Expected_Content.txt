@@ -1,0 +1,13 @@
+Expected files after work is done:
+
+Provided:
+Previous.pro  CODESYS project file
+
+Obtained:
+Previous.AS3  ASiMonitor project file
+PATH2_Previous_Config.TXT
+
+Obtained, files for your report:
+PATH1_Previous_Text.PDF
+PATH1_Previous_Graphic.PDF
+PATH2_Previous_Config.PDF (generated from PATH2_Previous_Config.TXT)
